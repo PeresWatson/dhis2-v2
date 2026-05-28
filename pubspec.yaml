@@ -1,0 +1,59 @@
+name: dhis2_sdk
+description: A production-ready Flutter SDK for DHIS2 platform integration with offline-first capabilities.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # GetX - State Management & Dependency Injection
+  get: ^4.6.5
+
+  # Networking
+  http: ^1.1.0
+  dio: ^5.3.1
+
+  # Local Storage & SQLite
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # Secure Storage
+  flutter_secure_storage: ^9.0.0
+
+  # Connectivity
+  connectivity_plus: ^5.0.0
+
+  # Dates & Time
+  intl: ^0.19.0
+
+  # Logging
+  logger: ^2.0.0
+
+  # Serialization
+  json_serializable: ^6.7.0
+  json_annotation: ^4.8.1
+
+  # Utils
+  crypto: ^3.0.3
+  uuid: ^4.0.0
+
+  # Local Notifications
+  flutter_local_notifications: ^16.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.6
+  json_serializable: ^6.7.0
+  mockito: ^5.4.0
+  mocktail: ^1.0.0
+
+flutter:
+  uses-material-design: true
